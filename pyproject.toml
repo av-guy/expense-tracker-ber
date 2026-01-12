@@ -29,7 +29,7 @@ expense-tracker = "expense_tracker.__main__:app"
 [project.optional-dependencies]
 dev = [
   "pytest==8.4.2",
-  "build==1.3.0",
+  "build==1.4.0",
   "pytest-cov"
 ]
 
